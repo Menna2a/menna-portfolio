@@ -62,13 +62,13 @@ export const projects = [
     links: [["عرض حيّ", "/pause/index.html"], ["Dribbble", DR + "27974281-PAUSE-Investment-Dashboard-Redesign"]],
   },
   {
-    tag: "UI · ويب · عقارات", year: "Figma", title: "EliteEstate", img: "eliteestate", more: ["eliteestate-2"],
-    short: "منصة عقارية أنيقة لمشتري العقارات والمستثمرين.",
+    tag: "UI · ويب · عقارات", year: "Figma + كود", title: "EliteEstate", img: "eliteestate", more: ["eliteestate-2", "eliteestate-3", "eliteestate-4", "eliteestate-5"],
+    short: "منصة عقارية أنيقة لمشتري العقارات والمستثمرين، صمّمتُها وبنيتُها كموقع ويب حيّ.",
     problem: "يحتاج المشترون والمستثمرون إلى استكشاف العقارات الفاخرة والثقة بالمنصة قبل التواصل.",
-    role: "مصممة UI/UX — مشروع تصوّري صُمّم في Figma.",
+    role: "مصممة UI/UX ومطوّرة واجهات أمامية: صمّمتُه في Figma وبنيتُه كموقع ويب حيّ.",
     process: ["أسلوب بصري نظيف وعصري", "تنقّل سهل لاستكشاف العقارات", "قسم لآراء العملاء يبني الثقة", "دعوات واضحة لاتخاذ إجراء لجذب العملاء المحتملين"],
-    result: "تجربة عقارية راقية من تصفّح العقارات حتى الاستفسار.",
-    links: [["الموقع المباشر", "https://elite-estates-xi.vercel.app/"], ["Dribbble", DR + "25642318-EliteEstate-A-Modern-Real-estate-Experience"]],
+    result: "موقع عقاري حيّ وراقٍ، من تصفّح العقارات حتى الاستفسار.",
+    links: [["الموقع المباشر", "https://elite-estates-xi.vercel.app/"]],
   },
   {
     tag: "UI · جوال وويب", year: "2024", title: "Glam Grove", img: "glamgrove", more: ["glamgrove-2", "glamgrove-3"],

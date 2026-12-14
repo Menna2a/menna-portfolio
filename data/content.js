@@ -62,13 +62,13 @@ export const projects = [
     links: [["Live demo", "/pause/index.html"], ["Dribbble", DR + "27974281-PAUSE-Investment-Dashboard-Redesign"]],
   },
   {
-    tag: "UI · Web · Real estate", year: "Figma", title: "EliteEstate", img: "eliteestate", more: ["eliteestate-2"],
-    short: "An elegant real-estate platform for property buyers and investors.",
+    tag: "UI · Web · Real estate", year: "Figma + Code", title: "EliteEstate", img: "eliteestate", more: ["eliteestate-2", "eliteestate-3", "eliteestate-4", "eliteestate-5"],
+    short: "An elegant real-estate platform for property buyers and investors, designed and built as a live website.",
     problem: "Buyers and investors need to explore high-end listings and trust the platform before they get in touch.",
-    role: "UI/UX Designer — concept project designed in Figma.",
+    role: "UI/UX Designer and front-end developer: designed in Figma and built as a live website.",
     process: ["Clean, modern visual style", "Intuitive navigation for exploring listings", "Testimonials section that builds trust", "Clear calls to action for lead generation"],
-    result: "A sophisticated real-estate experience from listings to enquiry.",
-    links: [["Live site", "https://elite-estates-xi.vercel.app/"], ["Dribbble", DR + "25642318-EliteEstate-A-Modern-Real-estate-Experience"]],
+    result: "A live, sophisticated real-estate site, from listings to enquiry.",
+    links: [["Live site", "https://elite-estates-xi.vercel.app/"]],
   },
   {
     tag: "UI · Mobile & Web", year: "2024", title: "Glam Grove", img: "glamgrove", more: ["glamgrove-2", "glamgrove-3"],
