@@ -5,7 +5,7 @@ const DR = "https://dribbble.com/shots/";
 export const profile = {
   name: "منة محمد",
   role: "مصممة UI/UX ومطوّرة واجهات أمامية",
-  location: "مقيمة بين القاهرة والشارقة، وأبحث عن فرص عمل في الإمارات",
+  location: "مقيمة بين القاهرة والشارقة",
   cv: "/Menna-Mohamed-CV.pdf",
 };
 
@@ -18,6 +18,7 @@ export const stats = [
 
 export const contacts = [
   ["البريد الإلكتروني", "mailto:Mennarehan3@outlook.com", "Mennarehan3@outlook.com"],
+  ["الهاتف", "tel:+201277347134", "+20 127 734 7134"],
   ["لينكدإن", "https://www.linkedin.com/in/menna-mohamed-4814ba211/", "menna-mohamed"],
   ["غيت هب", "https://github.com/Menna2a", "Menna2a"],
   ["دريبل", "https://dribbble.com/menna2a/shots", "menna2a"],
@@ -155,7 +156,7 @@ export const ui = {
   intro: {
     lines: [["أصمّم", ""], ["في اتجاهين.", "o"]],
     alt: { text: "I design in two directions.", lang: "en" },
-    bio: ["منة محمد — مصممة UI/UX ومطوّرة واجهات أمامية، مقيمة بين القاهرة والشارقة وأبحث عن فرص عمل في الإمارات. أصمّم واجهات تبدو طبيعية بالعربية والإنجليزية ", "معًا", "، ثم أبنيها بـ React."],
+    bio: ["منة محمد — مصممة UI/UX ومطوّرة واجهات أمامية، مقيمة بين القاهرة والشارقة. أصمّم واجهات تبدو طبيعية بالعربية والإنجليزية ", "معًا", "، ثم أبنيها بـ React."],
     hint: "مرّر لترى الانعكاس",
   },
   mirror: { aria: "بطاقة التطبيق نفسها بالعربية والإنجليزية", caps: ["العربية · RTL", "English · LTR"] },
@@ -175,7 +176,7 @@ export const ui = {
   process: { label: "( كيف أعمل )", step: "الخطوة" },
   contact: {
     marquee: [["لنتحدث —", "Let's talk —"], ["لنعمل معًا —", "Work together —"]],
-    based: "مقيمة بين القاهرة والشارقة · متاحة لوظائف UI/UX والواجهات الأمامية في الإمارات",
+    based: "مقيمة بين القاهرة والشارقة · متاحة لوظائف UI/UX والواجهات الأمامية، حضوريًا أو عن بُعد",
     footer: ["© 2026 منة محمد", "صُمّم في Figma · بُني بـ Next.js"],
   },
 };

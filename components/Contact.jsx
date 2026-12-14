@@ -1,5 +1,5 @@
 import { getContent } from "@/data";
-import { latin } from "@/lib/lang";
+import { latin, dirOf } from "@/lib/lang";
 
 export default function Contact({ lang }) {
   const { contacts, ui } = getContent(lang);
@@ -30,7 +30,7 @@ export default function Contact({ lang }) {
             <a key={label} href={href} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})} {...(isFile ? { download: true } : {})}>
               <span className="mono">{label}</span>
               <br />
-              <b {...latin(text)}>{text}</b>
+              <b {...latin(text)} dir={dirOf(text)}>{text}</b>
             </a>
           );
         })}

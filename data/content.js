@@ -5,7 +5,7 @@ const DR = "https://dribbble.com/shots/";
 export const profile = {
   name: "Menna Mohamed",
   role: "UI/UX designer & frontend developer",
-  location: "based in Cairo and Sharjah, looking for roles in the UAE",
+  location: "based in Cairo and Sharjah",
   cv: "/Menna-Mohamed-CV.pdf",
 };
 
@@ -18,6 +18,7 @@ export const stats = [
 
 export const contacts = [
   ["Email", "mailto:Mennarehan3@outlook.com", "Mennarehan3@outlook.com"],
+  ["Phone", "tel:+201277347134", "+20 127 734 7134"],
   ["LinkedIn", "https://www.linkedin.com/in/menna-mohamed-4814ba211/", "menna-mohamed"],
   ["GitHub", "https://github.com/Menna2a", "Menna2a"],
   ["Dribbble", "https://dribbble.com/menna2a/shots", "menna2a"],
@@ -178,7 +179,7 @@ export const ui = {
   process: { label: "( How I work )", step: "Step" },
   contact: {
     marquee: [["Let's talk —", "لنتحدث —"], ["Work together —", "لنعمل معاً —"]],
-    based: "Based in Cairo & Sharjah · Open to UI/UX and frontend roles in the UAE",
+    based: "Based in Cairo & Sharjah · Open to UI/UX and frontend roles, on-site or remote",
     footer: ["© 2026 Menna Mohamed", "Designed in Figma · Built with Next.js"],
   },
 };

@@ -4,7 +4,7 @@ import { fontVars, themeInit, alternates } from "../fonts";
 export const metadata = {
   title: "Menna Mohamed — UI/UX Designer & Frontend Developer",
   description:
-    "UI/UX designer and frontend developer based in Cairo and Sharjah, looking for roles in the UAE. Bilingual English/Arabic interfaces, designed in Figma and built in React.",
+    "UI/UX designer and frontend developer based in Cairo and Sharjah. Bilingual English/Arabic interfaces, designed in Figma and built in React.",
   alternates,
   openGraph: {
     title: "Menna Mohamed — UI/UX Designer & Frontend Developer",
