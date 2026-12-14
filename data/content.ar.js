@@ -68,7 +68,7 @@ export const projects = [
     role: "مصممة UI/UX — مشروع تصوّري صُمّم في Figma.",
     process: ["أسلوب بصري نظيف وعصري", "تنقّل سهل لاستكشاف العقارات", "قسم لآراء العملاء يبني الثقة", "دعوات واضحة لاتخاذ إجراء لجذب العملاء المحتملين"],
     result: "تجربة عقارية راقية من تصفّح العقارات حتى الاستفسار.",
-    links: [["Dribbble", DR + "25642318-EliteEstate-A-Modern-Real-estate-Experience"]],
+    links: [["الموقع المباشر", "https://elite-estates-xi.vercel.app/"], ["Dribbble", DR + "25642318-EliteEstate-A-Modern-Real-estate-Experience"]],
   },
   {
     tag: "UI · جوال وويب", year: "2024", title: "Glam Grove", img: "glamgrove", more: ["glamgrove-2", "glamgrove-3"],
@@ -170,7 +170,7 @@ export const ui = {
       ["أنها تُقرأ بالسلاسة نفسها من اليمين لليسار."],
     ],
   },
-  work: { title: ["أعمال مختارة"], open: "افتح دراسة الحالة ←", preview: "معاينة التصميم" },
+  work: { title: ["أعمال مختارة"], open: "افتح دراسة الحالة ←", live: "عرض مباشر ↗", preview: "معاينة التصميم" },
   caseStudy: { close: "إغلاق", problem: "المشكلة", role: "دوري", process: "المنهجية", result: "النتيجة", more: "شاشات إضافية", design: "تصميم", screen: "شاشة" },
   toolkit: { title: ["عُدّة ", "العمل"], intro: "ما أستخدمه للانتقال من صفحة فارغة إلى منتج يُطلق فعلًا. مرّر المؤشر أو اضغط على مهارة لترى أين استخدمتُها.", people: "العمل مع الآخرين", learning: "ما أتعلّمه الآن" },
   certs: { title: ["التعليم", "والشهادات"], intro: "شهاداتي الجامعية ودوراتي واعتماداتي — مرّر لتوزيع البطاقات، ومرّر المؤشر فوق إحداها لسحبها، وتحقّق من الاعتمادات مباشرة.", verify: "تحقّق من الشهادة ↗" },

@@ -33,6 +33,8 @@ export default function Work({ lang }) {
         <div className="track" id="track">
           {projects.map((p, i) => {
             const dribbble = p.links.find(([k]) => /Dribbble/.test(k));
+            // "Live demo" / "Live site", and their Arabic labels.
+            const live = p.links.find(([k]) => /Live|حيّ|مباشر/.test(k));
             return (
               <article className="panel" key={p.title}>
                 <div className="pt">
@@ -46,6 +48,9 @@ export default function Work({ lang }) {
                     <button className="go" type="button" onClick={() => setOpen(p)}>{t.open}</button>
                     {dribbble && (
                       <a className="dl mono" href={dribbble[1]} target="_blank" rel="noopener noreferrer">Dribbble ↗</a>
+                    )}
+                    {live && (
+                      <a className="dl mono" href={live[1]} target="_blank" rel="noopener noreferrer">{t.live}</a>
                     )}
                   </div>
                 </div>

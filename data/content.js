@@ -68,7 +68,7 @@ export const projects = [
     role: "UI/UX Designer — concept project designed in Figma.",
     process: ["Clean, modern visual style", "Intuitive navigation for exploring listings", "Testimonials section that builds trust", "Clear calls to action for lead generation"],
     result: "A sophisticated real-estate experience from listings to enquiry.",
-    links: [["Dribbble", DR + "25642318-EliteEstate-A-Modern-Real-estate-Experience"]],
+    links: [["Live site", "https://elite-estates-xi.vercel.app/"], ["Dribbble", DR + "25642318-EliteEstate-A-Modern-Real-estate-Experience"]],
   },
   {
     tag: "UI · Mobile & Web", year: "2024", title: "Glam Grove", img: "glamgrove", more: ["glamgrove-2", "glamgrove-3"],
@@ -173,7 +173,7 @@ export const ui = {
       ["it reads just as well right-to-left."],
     ],
   },
-  work: { title: ["Selected", "work"], open: "Open case study →", preview: "design preview" },
+  work: { title: ["Selected", "work"], open: "Open case study →", live: "Live ↗", preview: "design preview" },
   caseStudy: { close: "Close", problem: "The problem", role: "My role", process: "Process", result: "Result", more: "More screens", design: "design", screen: "screen" },
   toolkit: { title: ["Tool", "kit"], intro: "What I use to go from a blank page to a shipped product. Hover or tap a skill to see where I've used it.", people: "Working with others", learning: "Learning next" },
   certs: { title: ["Education &", "certificates"], intro: "Degrees, courses and credentials — scroll to deal the cards, hover one to pull it out, and verify the credentials directly.", verify: "Verify credential ↗" },
