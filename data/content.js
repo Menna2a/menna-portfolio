@@ -18,7 +18,8 @@ export const stats = [
 
 export const contacts = [
   ["Email", "mailto:Mennarehan3@outlook.com", "Mennarehan3@outlook.com"],
-  ["Phone", "tel:+201277347134", "+20 127 734 7134"],
+  ["Phone · UAE", "tel:+971566977300", "+971 56 697 7300"],
+  ["Phone · Egypt", "tel:+201277347134", "+20 127 734 7134"],
   ["LinkedIn", "https://www.linkedin.com/in/menna-mohamed-4814ba211/", "menna-mohamed"],
   ["GitHub", "https://github.com/Menna2a", "Menna2a"],
   ["Dribbble", "https://dribbble.com/menna2a/shots", "menna2a"],
