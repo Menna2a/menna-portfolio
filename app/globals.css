@@ -71,14 +71,14 @@ a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 
 .hs{position:relative}
 .hs .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
-.hs-h{position:absolute;top:80px;left:max(3vw,14px);right:max(3vw,14px);display:flex;justify-content:space-between;align-items:end;gap:16px}
+.hs-h{position:relative;flex-shrink:0;margin:80px max(3vw,14px) 0;display:flex;justify-content:space-between;align-items:end;gap:16px}
 .hs-meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex-shrink:0}
-.hs-prog{position:absolute;inset:auto 0 -16px;height:2px;background:var(--line)}
+.hs-prog{position:absolute;inset:auto 0 -28px;height:2px;background:var(--line)}
 .hs-prog i{display:block;height:100%;background:var(--acc);transform-origin:left;transform:scaleX(var(--p,0))}
 :root[dir=rtl] .hs-prog i{transform-origin:right}
 .hs-h h2{font-size:clamp(36px,5.4vw,88px);text-transform:uppercase}
-.track{display:flex;gap:4vw;padding-inline:max(3vw,14px);will-change:transform;transform:translate3d(var(--tx,0),0,0) skewX(var(--sk,0deg));margin-top:90px}
-.panel{flex:0 0 min(76vw,980px);height:min(60svh,560px);border-radius:28px;background:var(--card);border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);overflow:hidden}
+.track{display:flex;gap:4vw;padding-inline:max(3vw,14px);will-change:transform;transform:translate3d(var(--tx,0),0,0) skewX(var(--sk,0deg));flex:1;min-height:0;align-items:center;padding-block:52px 24px}
+.panel{flex:0 0 min(76vw,980px);height:min(60svh,560px,100%);border-radius:28px;background:var(--card);border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);overflow:hidden}
 .pt{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:12px}
 .pt .n{font-size:clamp(60px,9vw,140px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
 .pt h3{font-size:clamp(28px,3.4vw,52px)}.pt p{margin:8px 0 0;color:var(--mute)}
@@ -90,7 +90,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .pv img{position:absolute;top:0;left:-6%;width:112%;height:100%;object-fit:cover;object-position:center top;transform:translateX(var(--px,0)) scale(1.02);transition:scale .8s cubic-bezier(.2,.8,.2,1)}
 .panel:hover .pv img{scale:1.05}
 .cs-img{display:block;width:100%;height:auto;border-radius:16px;margin:16px 0 4px;border:1px solid var(--line)}
-@media (max-width:760px){.panel{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,.8fr) minmax(0,1fr);height:68svh;flex-basis:84vw}.pv{order:-1}.pt .n{display:none}}
+@media (max-width:760px){.panel{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,.8fr) minmax(0,1fr);height:min(68svh,100%);flex-basis:84vw}.pv{order:-1}.pt .n{display:none}}
 
 
 @property --lift{syntax:'<length>';inherits:false;initial-value:0px}
@@ -136,7 +136,7 @@ html{overflow-x:clip}
 /* ---------- Certificates: a hand of cards that fans out ---------- */
 .ce{position:relative;height:260vh}
 .cpin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;padding:90px max(3vw,14px) 30px}
-.ceh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.ceh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
 .ceh h2{font-size:clamp(40px,6vw,100px);text-transform:uppercase}.ceh h2 em{font-style:normal;color:var(--acc)}
 .ceh p{margin:0;color:var(--mute);max-width:40ch}
 .deck{position:relative;flex:1;min-height:420px}
@@ -145,6 +145,7 @@ html{overflow-x:clip}
  display:flex;flex-direction:column;box-shadow:0 30px 60px -30px #000a;z-index:var(--z,1);
  -webkit-mask:radial-gradient(circle 12px at 0 66%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% 66%,#0000 98%,#000) right/51% 100% no-repeat;
  mask:radial-gradient(circle 12px at 0 66%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% 66%,#0000 98%,#000) right/51% 100% no-repeat}
+@media (max-height:800px){.cert{top:48%;height:clamp(300px,46svh,400px);margin-top:calc(clamp(300px,46svh,400px)/-2)}}
 .cert:hover,.cert:focus-within{--lift:-26px;z-index:20}
 .cert .top{padding:20px 20px 16px;border-radius:22px 22px 0 0;flex:0 0 66%;display:flex;flex-direction:column;justify-content:space-between}
 .cert.hl .top{background:var(--acc);color:var(--on)}.cert.dk .top{background:var(--ink);color:var(--bg)}
@@ -193,7 +194,7 @@ footer{padding:30px max(3vw,14px);display:flex;justify-content:space-between;gap
 .cs p,.cs li{color:var(--mute);margin:0}.cs ul{padding-inline-start:20px;margin:0}
 .cs-x{float:right;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:22px;cursor:pointer}
 .cs-l{display:flex;gap:18px;margin-top:20px}.cs-l a{font-weight:600}
-@media (prefers-reduced-motion:reduce){.mirror,.ring{height:auto}.stage,.ring .pin{position:relative;height:auto;padding-block:100px}.hs .pin{position:relative;height:auto;padding-block:160px 60px}.track{flex-direction:column;transform:none}.panel{flex-basis:auto;width:100%}.ln>span{transform:none}.st>div{opacity:1;transform:none;grid-area:auto;margin-bottom:24px}.big{display:none}}
+@media (prefers-reduced-motion:reduce){.mirror,.ring{height:auto}.stage,.ring .pin{position:relative;height:auto;padding-block:100px}.hs .pin{position:relative;height:auto;padding-block:0 60px}.track{flex-direction:column;transform:none;flex:none}.panel{flex-basis:auto;width:100%;height:min(60svh,560px)}.ln>span{transform:none}.st>div{opacity:1;transform:none;grid-area:auto;margin-bottom:24px}.big{display:none}}
 
 /* ---------- Next.js additions ---------- */
 .skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--acc);color:var(--on);padding:10px 14px;border-radius:10px}
