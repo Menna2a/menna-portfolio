@@ -15,7 +15,7 @@ export default function ScrollScenes({ lang }) {
     const root = document.documentElement;
     const bar = $("bar");
     const mir = $("mirror"), flip = $("flip"), cap = $("cap"), stage = mir.querySelector(".stage");
-    const hs = $("work"), track = $("track"), count = $("hsCount");
+    const hs = $("work"), track = $("track"), count = $("hsCount"), hsBar = $("hsBar");
     const ce = $("certs"), deck = $("deck"), certs = [...deck.children];
     const ring = $("process"), wheel = ring.querySelector(".wheel svg"), arc = $("arc"), stepN = $("stepN");
     const stepEls = [...$("steps").children], dotEls = [...$("dots").children];
@@ -68,6 +68,7 @@ export default function ScrollScenes({ lang }) {
         // Gallery: slides sideways and leans with scroll speed.
         const hp = progress(hs), dist = track.scrollWidth - innerWidth;
         track.style.setProperty("--tx", `${-DIR * hp * dist}px`);
+        hsBar.style.setProperty("--p", hp.toFixed(4));
         sk += (clamp(DIR * vel * 0.07, -7, 7) - sk) * 0.18;
         track.style.setProperty("--sk", `${sk.toFixed(2)}deg`);
         panels.forEach((pn, i) => {

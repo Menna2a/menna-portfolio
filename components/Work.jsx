@@ -28,7 +28,12 @@ export default function Work({ lang }) {
       <div className="pin">
         <div className="hs-h">
           <h2>{t.title[0]}{t.title[1] && <><br />{t.title[1]}</>}</h2>
-          <div className="mono" id="hsCount" dir="ltr">01 / {total}</div>
+          <div className="hs-meta">
+            <div className="mono" id="hsCount" dir="ltr">01 / {total}</div>
+            {/* The gallery holds the page for a while: this lets people jump past it. */}
+            <a className="dl mono" href="#skills">{t.skip}</a>
+          </div>
+          <div className="hs-prog" aria-hidden="true"><i id="hsBar" /></div>
         </div>
         <div className="track" id="track">
           {projects.map((p, i) => {
